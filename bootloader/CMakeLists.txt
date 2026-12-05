@@ -3,6 +3,7 @@
 cmake_minimum_required(VERSION 3.28.0)
 
 set(BOARD_DIRECTORIES ${CMAKE_CURRENT_LIST_DIR}/../../zephyr_board/stm32_h743xih6_custom_boot)
+set(BOARD_DIRECTORIES ${CMAKE_CURRENT_LIST_DIR}/../../zephyr_board/your_board_name)
 
 find_package(Zephyr REQUIRED HINTS $ENV{ZEPHYR_BASE})
 project(bootloader)

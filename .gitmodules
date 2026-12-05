@@ -1,0 +1,12 @@
+[submodule "test_app/api"]
+	path = test_app/api
+	url = https://github.com/leejugy/zephyr_api
+	branch = main
+[submodule "bootloader/api"]
+	path = bootloader/api
+	url = https://github.com/leejugy/zephyr_api
+	branch = main
+[submodule "ipc/api"]
+	path = ipc/api
+	url = https://github.com/leejugy/zephyr_api
+	branch = main
