@@ -1,9 +1,9 @@
 #include "main.h"
+#include "api_start.h"
 #include "api_ymodem.h"
 #include "api_uart.h"
 #include "app_boot.h"
 
-//todo ymodem flash write 구현
 uart_t console_uart = {
     0,
 };
@@ -263,7 +263,7 @@ K_THREAD_DEFINE(boot,
                 0,
                 SYS_FOREVER_MS);
 
-void boot_init()
+static void boot_init()
 {
     uart_init_t init = {
         0,
@@ -281,8 +281,10 @@ void boot_init()
         return;
     }
 }
+INIT_LV0_REIGSTER(boot_init);
 
-void boot_start_thread()
+static void boot_start_thread()
 {
     k_thread_start(boot);
 }
+THREAD_START_REGISTER(boot_start_thread);

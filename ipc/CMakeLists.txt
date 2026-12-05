@@ -8,12 +8,15 @@ find_package(Zephyr REQUIRED HINTS $ENV{ZEPHYR_BASE})
 project(bootloader)
 
 target_sources(app PRIVATE 
+    # source
     src/main.c
-    src/app_shell.c
+    # api
     api/api_i2c.c
     api/api_uart.c
-    api/api_ymodem.c
     api/api_sd.c
+    api/api_ymodem.c
+    api/api_start.c
+    api/api_shell.c
 )
 
 target_include_directories(app PRIVATE

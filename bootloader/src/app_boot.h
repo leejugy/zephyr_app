@@ -15,8 +15,4 @@
 #ifdef BOOT_STM32_RESET
 #include <stm32h743xx.h>
 #endif
-
-void boot_init();
-void boot_start_thread();
-
 #endif
